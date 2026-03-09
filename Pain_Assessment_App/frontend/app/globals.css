@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global dark theme */
+body {
+  @apply bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-slate-100 antialiased;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-700 rounded;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-900;
+}
+
+/* Card component */
+.card {
+  @apply rounded-2xl p-6 bg-slate-900/80 border border-slate-800 shadow-lg backdrop-blur-sm;
+}
+
+/* Table styling */
+.table {
+  @apply w-full text-sm border-collapse;
+}
+.table thead {
+  @apply bg-slate-800/60 text-slate-400 uppercase tracking-wide text-xs;
+}
+.table tbody tr {
+  @apply border-t border-slate-800 hover:bg-slate-800/40 transition-colors;
+}
+
+/* Badge styling */
+.badge {
+  @apply px-2 py-0.5 rounded-full text-xs font-semibold;
+}
+.badge-success {
+  @apply bg-green-500/20 text-green-400;
+}
+.badge-failed {
+  @apply bg-red-500/20 text-red-400;
+}
+.badge-running {
+  @apply bg-yellow-500/20 text-yellow-400 animate-pulse;
+}
+.badge-default {
+  @apply bg-slate-700 text-slate-300;
+}
