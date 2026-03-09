@@ -1,0 +1,11 @@
+Third‑party notices
+
+- FER+ (Emotion FERPlus) ONNX model:
+  * Hugging Face pointer with checksum (a2a2ba6...): https://huggingface.co/webml/models-moved/blob/0e73dc3/emotion-ferplus-8.onnx
+  * Model Zoo moved note: https://github.com/onnx/models/issues/664
+
+- ONNX Runtime models page:
+  * https://onnxruntime.ai/models
+
+- Background on FER+ labels and preprocessing:
+  * Microsoft FER+: https://github.com/microsoft/FERPlus

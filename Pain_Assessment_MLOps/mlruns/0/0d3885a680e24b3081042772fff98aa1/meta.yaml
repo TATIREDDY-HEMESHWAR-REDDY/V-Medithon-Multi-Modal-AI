@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/0d3885a680e24b3081042772fff98aa1/artifacts
+deleted_time: 1756806862205
+end_time: 1756806752199
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 0d3885a680e24b3081042772fff98aa1
+run_name: live_inference
+run_uuid: 0d3885a680e24b3081042772fff98aa1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756806750201
+status: 4
+tags: []
+user_id: ANSAPR

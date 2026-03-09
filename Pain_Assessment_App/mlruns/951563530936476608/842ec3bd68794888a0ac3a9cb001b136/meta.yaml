@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/ANSAPR/Desktop/pain-assessment-final/mlruns/951563530936476608/842ec3bd68794888a0ac3a9cb001b136/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '951563530936476608'
+lifecycle_stage: active
+run_id: 842ec3bd68794888a0ac3a9cb001b136
+run_name: live-2025-09-03T02:51:46.500684
+run_uuid: 842ec3bd68794888a0ac3a9cb001b136
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756867906500
+status: 1
+tags: []
+user_id: unknown

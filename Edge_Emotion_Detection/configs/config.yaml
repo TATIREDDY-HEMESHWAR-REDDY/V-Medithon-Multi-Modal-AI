@@ -1,0 +1,16 @@
+# Default configuration for best_edge_emotion_cam
+camera_index: 0
+confidence_threshold: 0.6
+use_face_alignment: true        # rotate faces level using MediaPipe FaceMesh eye landmarks
+execution_provider: "auto"      # "auto" | "cuda" | "cpu"
+model:
+  kind: "ferplus_onnx"          # FER+ ONNX model (64x64 grayscale), highly accurate and lightweight
+  path: app/models/emotion-ferplus-8.onnx
+  labels: ["neutral","happiness","surprise","sadness","anger","disgust","fear","contempt"]
+score:
+  # We compress probabilities into a single scalar (0–10) for your LLM pipeline.
+  weights: [5.0, 9.0, 8.0, 2.0, 1.5, 1.5, 1.2, 0.8]  # class importance
+  smoothing_alpha: 0.15          # EMA smoothing for temporal stability
+api:
+  host: "0.0.0.0"
+  port: 8000
