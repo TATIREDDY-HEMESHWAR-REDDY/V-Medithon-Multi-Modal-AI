@@ -3,7 +3,7 @@ import mlflow
 import mlflow.sklearn
 import pandas as pd
 import numpy as np
-from sklearn.metrics import accuracy_score, f1_score, confusion_matrix, mean_squared_error, r2_score
+from sklearn.metrics import accuracy_score, f1_score, confusion_matrix, root_mean_squared_error, r2_score
 import matplotlib.pyplot as plt
 from joblib import dump
 from .config import MLFLOW_TRACKING_URI, DATA_PATH, FEATURES, TARGET_CLASS, TARGET_REG, RANDOM_SEED
@@ -53,7 +53,7 @@ def main(data_path: str | None = None):
 
         acc = accuracy_score(y_clf_te, y_clf_pred)
         f1m = f1_score(y_clf_te, y_clf_pred, average="macro")
-        rmse = mean_squared_error(y_reg_te, y_reg_pred, squared=False)
+        rmse = root_mean_squared_error(y_reg_te, y_reg_pred)
         r2 = r2_score(y_reg_te, y_reg_pred)
 
         mlflow.log_metric("clf_accuracy", acc)

@@ -11,7 +11,8 @@ A full-stack application (frontend + backend) to monitor and record patient pain
 
 ### 2. 🤖 Pain Assessment MLOps (`Pain_Assessment_MLOps`)
 The ML pipeline backend for the pain assessment model. Tracks experiments, logs model metrics, and artifacts using MLFlow.
-- **Tech Stack**: Python, MLFlow, scikit-learn.
+- **Tech Stack**: Python, MLflow, scikit-learn, XGBoost.
+- **Results** (held-out 20%): pain level accuracy 0.71, pain score R² 0.69 and RMSE 1.18. See [its README](Pain_Assessment_MLOps/README.md).
 
 ### 3. 📸 Edge Emotion Detection (`Edge_Emotion_Detection`)
 A real-time edge AI solution utilizing the webcam to detect patients' emotional states and facial micro-expressions.

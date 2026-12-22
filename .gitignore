@@ -6,3 +6,8 @@ venv/
 .venv/
 __pycache__/
 .DS_Store
+
+# build and experiment output
+.next/
+mlruns/
+mlartifacts/

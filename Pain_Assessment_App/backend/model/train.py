@@ -1,7 +1,7 @@
 import os, joblib, mlflow, mlflow.sklearn
 import pandas as pd
 from sklearn.model_selection import train_test_split
-from sklearn.metrics import accuracy_score, f1_score, mean_absolute_error, mean_squared_error, r2_score, confusion_matrix
+from sklearn.metrics import accuracy_score, f1_score, mean_absolute_error, root_mean_squared_error, r2_score, confusion_matrix
 import matplotlib.pyplot as plt
 from xgboost import XGBClassifier, XGBRegressor
 from .utils import get_or_create_experiment, ensure_dirs
@@ -74,7 +74,7 @@ def train_if_needed():
         reg.fit(Xrtr, yrtr)
         yreg = reg.predict(Xrte)
         import numpy as np
-        rmse = float(mean_squared_error(yrte, yreg, squared=False))
+        rmse = float(root_mean_squared_error(yrte, yreg))
         mae = float(mean_absolute_error(yrte, yreg))
         r2 = float(r2_score(yrte, yreg))
         mlflow.log_metric("reg_rmse", rmse)
